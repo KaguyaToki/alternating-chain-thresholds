@@ -1,0 +1,8 @@
+Gaussian uniform [0.99963329215772, 0.99963329215773]
+Gaussian moved   [0.92475187282218, 0.92475187282219]
+Gaussian gain    [0.07488141933554, 0.07488141933555]
+Two-site threshold below 0.27: proved by the coefficient bound.
+Four-site scaled excess at t=7/25 [-0.006094726, -0.005563306]
+Four-site scaled excess at t=29/100 [-0.001747326, -0.001215906]
+All-period threshold in t [0.4926543100, 0.4926543101]
+All rational checks passed. The general theorem requires the analytic proof.
